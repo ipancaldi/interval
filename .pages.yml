@@ -2,7 +2,7 @@
 #
 # Gives non-developers a friendly editing UI over this repo's content.
 # Sign in at https://app.pagescms.org with GitHub, open this repo and
-# select the `v2` BRANCH (the site deploys from v2, not main).
+# select the `main` BRANCH (the site deploys from main).
 #
 # Every save commits to the branch → GitHub Actions rebuilds and
 # deploys the site automatically (~1 min).

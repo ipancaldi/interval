@@ -1,6 +1,6 @@
 # Builds the v2/ Astro site and publishes it to GitHub Pages.
 #
-# Triggers on push to the `v2` branch (and manual dispatch). The repo's
+# Triggers on push to the `main` branch (and manual dispatch). The repo's
 # Pages source must be set to "GitHub Actions" in repo settings.
 #
 # At runtime we tell Astro to build with:
@@ -9,11 +9,11 @@
 # so every asset path resolves at the custom-domain root. A CNAME file in
 # v2/public keeps the custom domain attached across Actions deploys.
 
-name: Deploy v2 to GitHub Pages
+name: Deploy site to GitHub Pages
 
 on:
   push:
-    branches: [v2]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
