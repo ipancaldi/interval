@@ -8,7 +8,7 @@ data:
   hero:
     eyebrowLeft: IV001 — Total Experience Design
     eyebrowRight: Experience Advisory · Design Lab
-    title: Experience-Led Research, Strategy & Design.
+    title: Experience-led <em>Research, Strategy & Design</em>.
     subtitle: >-
       Interval is a global research, strategy and design advisory working across
       the commercial, cultural and sports sectors. 
