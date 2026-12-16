@@ -91,7 +91,7 @@ data:
           conventional thinking, bring fresh perspectives and uncover new
           opportunities.
       - num: "06"
-        title: Designed for<em>Impact</em>
+        title: Designed for <em>Impact</em>
         body: >
           Strategy is only as valuable as the outcomes it delivers. We design
           with commercial performance, operational realities and implementation
