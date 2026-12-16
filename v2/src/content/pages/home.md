@@ -83,6 +83,20 @@ data:
           experimentation, rapid prototyping and real-world validation to
           challenge assumptions, refine solutions and reduce risk before
           committing significant resources.
+      - num: "05"
+        title: Think Beyond <em>Boundaries</em>
+        body: >
+          The best ideas do not always come from within your own industry. We
+          draw on expertise across sectors, disciplines and markets to challenge
+          conventional thinking, bring fresh perspectives and uncover new
+          opportunities.
+      - num: "06"
+        title: Designed for<em>Impact</em>
+        body: >
+          Strategy is only as valuable as the outcomes it delivers. We design
+          with commercial performance, operational realities and implementation
+          in mind, creating solutions that deliver measurable and sustainable
+          value for organisations and the people they serve.
   outcomes:
     label: IV001 — Our Impact
     heading: The value we create.
