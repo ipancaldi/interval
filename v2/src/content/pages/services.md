@@ -49,33 +49,32 @@ data:
         How do we translate strategic ambition into measurable and lasting
         change?
   sectors:
-    - image: /assets/images/Retail&Consumer.png
+    - image: /assets/images/Retail&Consumer regrade.png
       alt: >-
         Shoppers browse clothing and speak with a sales associate inside a
         warmly lit flagship store with a sweeping bronze staircase.
       caption: Retail & Consumer
-    - image: /assets/images/Financial Services.png
-      alt: >-
-        Pedestrians cross the plaza outside a glass-fronted financial
-        headquarters, with neighbouring buildings reflected in its façade.
-      caption: "Financial Services "
-    - image: /assets/images/Media&Entertainment.png
+    - image: /assets/images/Media&Entertainment regrade.png
       alt: >-
         A camera operator and director work together on a film set, surrounded
         by warm studio lighting and red scenery.
       caption: Media & Entertainment
-    - image: /assets/images/Culture Experience Economy.png
+    - image: /assets/images/Financial Services regrade.png
+      alt: >-
+        Pedestrians cross the plaza outside a glass-fronted financial
+        headquarters, with neighbouring buildings reflected in its façade.
+      caption: Financial Services
+    - image: /assets/images/Culture Experience Economy regrade.png
       alt: >-
         Visitors explore a gallery filled with flowing translucent ribbons
         illuminated in blue and amber, with reflections across the polished
         floor.
       caption: Culture Experience Economy
-    - image: /assets/images/Sports Tourism Leisure.png
-      alt: >-
+    - alt: >-
         Spectators wearing red and white scarves walk beneath a stadium’s
         exposed concrete structure towards the glazed concourse entrances.
       caption: Sports, Tourism & Leisure
-    - image: /assets/images/Industrial B2B.png
+    - image: /assets/images/Industrial B2B regrade.png
       alt: >-
         Two engineers wearing safety glasses examine a machined metal component
         beside industrial equipment on a factory floor.
