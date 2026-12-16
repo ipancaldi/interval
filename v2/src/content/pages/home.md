@@ -107,7 +107,7 @@ data:
       to make, learn, read and socialise. 
     topLeft: FIG. 01 — Perspectives on Change
     topRight: Human · Commercial
-    caption: Seeing things differently. <em>Creating better outcomes.</em> at once.
+    caption: Seeing things differently. <em>Creating better outcomes.</em>
     metaRight: "Strategy · Experience · Commercial "
 ---
 Placeholder body.
