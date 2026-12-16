@@ -7,15 +7,20 @@ meta:
 data:
   hero:
     eyebrowLeft: IV001 — Total Experience Design
-    eyebrowRight: Experience Advisory · Design Lab
-    title: Experience-led <em>Research, Strategy & Design</em>.
-    subtitle: >-
-      Interval is a global research, strategy and design advisory working across
-      the commercial, cultural and sports sectors. 
+    eyebrowRight: Strategy. Experience. Transformation.
+    title: Experience-led <em>Strategy, Design & Transformation</em>.
+    subtitle: >
+      Interval is an independent, senior-led strategy, experience and
+      transformation consultancy.
+
+
+      We combine the rigour of management consulting with the creativity of
+      design and innovation to help organisations unlock growth, reimagine
+      products and services, transform experiences and deliver lasting value.
     secondary: >-
-      We combine rigorous research and deep sector expertise to shape
-      experiences that build engagement, strengthen relationships and create
-      lasting value.
+      Bringing together deep commercial expertise, human insight and
+      cross-sector perspectives, we work with organisations from strategic
+      ambition through to design and implementation.
   problem:
     label: IV001 / The Problem
     title: Designing for <em>Change</em>.
@@ -33,56 +38,62 @@ data:
         is a gap between what an organisation wants to achieve and the
         experience it can deliver.
   newModel:
-    label: IV001 / Our Solution
-    title: A Connected Approach — <em>Research, Strategy & Design</em>.
+    label: IV001 / Our Approach
+    title: A Connected Approach — <em>Strategy, Experience & Transformation</em>.
     intro: >-
-      We bring research, strategy and design together to understand audiences
-      and sector context, set clear direction and shape experiences across the
-      whole journey.
+      We connect strategic thinking, human insight and creative design to help
+      organisations grow, innovate and transform.
 
 
-      We consider people, services, content, technology and place as connected
-      parts of the experience. This keeps our recommendations grounded in
-      evidence and helps carry them into delivery-creating experiences that are
-      relevant to audiences and sustainable for the organisations behind them.
+      From identifying new sources of growth and developing compelling customer
+      propositions to redesigning services and transforming operating models, we
+      bring a connected perspective to complex business challenges.
+
+
+      Our senior consulting team combines cross-sector expertise with hands-on
+      industry experience, ensuring our recommendations are grounded in
+      evidence, commercially viable and designed for delivery
     exploreHref: /approach/
     exploreLabel: Explore the approach
     principles:
       - num: "01"
         title: Human Before <em>Technology</em>
-        body: >-
-          Experiences should start with human behaviour, emotion and need — not
-          with systems, platforms or hardware.
+        body: >
+          Strategy, innovation and transformation should start with a deep
+          understanding of human behaviour, motivations and needs. Technology is
+          an enabler, not the starting point.
       - num: "02"
-        title: Designed Across the <em>Whole Journey</em>
-        body: >-
-          Adaptive spaces succeed when every touchpoint works together —
-          physical, digital, operational, sensory and commercial.
+        title: See the <em>Whole Picture</em>
+        body: >
+          Business challenges rarely exist in isolation. We consider the
+          connections between strategy, people, products, services, technology
+          and operations to create solutions that work across the whole
+          organisation and customer journey.
       - num: "03"
         title: Insight Meets <em>Hindsight</em>
-        body: >-
-          We combine forward-looking vision, emerging behaviours and evolving
-          technologies with real-world delivery experience — ensuring ideas are
-          not only compelling in concept, but achievable, sustainable and
-          commercially effective in practice.
+        body: >
+          We combine fresh insight, emerging trends and forward-looking thinking
+          with the commercial judgement and real-world delivery experience of
+          senior practitioners. Our ideas are ambitious, but grounded in what it
+          takes to make them happen.
       - num: "04"
-        title: Test Before You <em>Build</em>
-        body: >-
-          The complexity of adaptive spaces means critical experience decisions
-          should be tested, not assumed. We use rapid prototyping, iteration and
-          real-world validation to explore ideas early, reduce risk and refine
-          experiences before major investment or delivery.
+        title: Test Before You <em>Invest</em>
+        body: >
+          Critical business decisions should be tested, not assumed. We use
+          experimentation, rapid prototyping and real-world validation to
+          challenge assumptions, refine solutions and reduce risk before
+          committing significant resources.
   outcomes:
-    label: IV001 — Experience Outcomes
-    heading: What Total Experience Design delivers.
+    label: IV001 — Our Impact
+    heading: The value we create.
   pause:
-    image: /assets/images/editorial/home-adaptability.jpg
+    image: /assets/images/exec-169af1f8-8e64-48ec-979e-66fa7f0b84ef.png
     alt: >-
-      A commercial district at golden hour — people crossing an open plaza
-      between mixed-use buildings.
-    topLeft: FIG. 01 — Adaptive spaces, mixed-use
-    topRight: Spatial · Commercial
-    caption: One place, asked to be <em>many things</em> at once.
-    metaRight: Total Experience Design
+      A light-filled cultural space where people of different generations gather
+      to make, learn, read and socialise. 
+    topLeft: FIG. 01 — Perspectives on Change
+    topRight: Human · Commercial
+    caption: Seeing things differently. <em>Creating better outcomes.</em> at once.
+    metaRight: "Strategy · Experience · Commercial "
 ---
 Placeholder body.
