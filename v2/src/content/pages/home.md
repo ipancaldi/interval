@@ -2,8 +2,8 @@
 meta:
   title: Interval
   description: >-
-    Interval is a global research, strategy and design advisory working across
-    the commercial, cultural, sports and immersive infrastructure projects.
+    Interval is an independent, senior-led strategy, experience and
+    transformation consultancy.
 data:
   hero:
     eyebrowLeft: IV001 — Total Experience Design
