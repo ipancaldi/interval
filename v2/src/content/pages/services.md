@@ -80,4 +80,4 @@ data:
         beside industrial equipment on a factory floor.
       caption: Industrial & B2B Services
 ---
-Placeholder body.
+Placeholder body. 
