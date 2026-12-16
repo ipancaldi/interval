@@ -49,20 +49,36 @@ data:
         How do we translate strategic ambition into measurable and lasting
         change?
   sectors:
-    - image: /assets/images/editorial/sector-sports.jpg
+    - image: /assets/images/Retail&Consumer.png
       alt: >-
-        A sweeping timber-roofed velodrome at golden hour, set in long meadow
-        grass.
-      caption: Sports & Venues
-    - image: /assets/images/editorial/sector-cultural.jpg
+        Shoppers browse clothing and speak with a sales associate inside a
+        warmly lit flagship store with a sweeping bronze staircase.
+      caption: Retail & Consumer
+    - image: /assets/images/Financial Services.png
       alt: >-
-        An angular stone museum above a broad public stair, visitors gathered
-        across the steps.
-      caption: Cultural Infrastructure
-    - image: /assets/images/editorial/sector-commercial.jpg
+        Pedestrians cross the plaza outside a glass-fronted financial
+        headquarters, with neighbouring buildings reflected in its façade.
+      caption: "Financial Services "
+    - image: /assets/images/Media&Entertainment.png
       alt: >-
-        A commercial plaza framed by a red louvred facade, two figures crossing
-        in motion blur.
-      caption: Commercial Developments
+        A camera operator and director work together on a film set, surrounded
+        by warm studio lighting and red scenery.
+      caption: Media & Entertainment
+    - image: /assets/images/Culture Experience Economy.png
+      alt: >-
+        Visitors explore a gallery filled with flowing translucent ribbons
+        illuminated in blue and amber, with reflections across the polished
+        floor.
+      caption: Culture Experience Economy
+    - image: /assets/images/Sports Tourism Leisure.png
+      alt: >-
+        Spectators wearing red and white scarves walk beneath a stadium’s
+        exposed concrete structure towards the glazed concourse entrances.
+      caption: Sports, Tourism & Leisure
+    - image: /assets/images/Industrial B2B.png
+      alt: >-
+        Two engineers wearing safety glasses examine a machined metal component
+        beside industrial equipment on a factory floor.
+      caption: Industrial & B2B Services
 ---
 Placeholder body.
